@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Menú Hacienda Canelos</title>
+
+<style>
+
+  html{
+    scroll-behavior:smooth;
+  }
+
+body{
+font-family: Arial, sans-serif;
+margin:auto;
+max-width:700px;
+background:#f9f9f9;
+color:#333;
+padding:20px;
+}
+
+h1{
+text-align:center;
+color:#d4a017;
+letter-spacing:2px;
+}
+
+h2{
+background:#d4a017;
+color:white;
+padding:10px;
+margin-top:35px;
+scroll-margin-top:30px;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+border-bottom:1px solid #ddd;
+padding:10px 5px;
+}
+
+.price{
+font-weight:bold;
+}
+
+.note{
+margin-top:10px;
+font-size:14px;
+color:#666;
+}
+.header-row{
+display:flex;
+font-weight:bold;
+border-bottom:2px solid #d4a017;
+padding:8px 5px;
+margin-top:20px;
+}
+
+.header-row span{
+flex:1;
+}
+
+.header-row span:nth-child(1){
+text-align:left;
+}
+
+.header-row span:nth-child(2),
+.header-row span:nth-child(3){
+text-align:center;
+}
+
+.drink{
+display:flex;
+padding:8px 5px;
+border-bottom:1px solid #ddd;
+}
+
+.drink span{
+flex:1;
+}
+
+.drink span:nth-child(1){
+text-align:left;
+}
+
+.drink span:nth-child(2),
+.drink span:nth-child(3){
+text-align:center;
+}
+@media (max-width: 600px){
+
+body{
+font-size:16px;
+padding:10px;
+}
+
+.header-row span{
+font-size:14px;
+}
+
+.drink span{
+font-size:14px;
+}
+
+h2{
+font-size:18px;
+}
+.menu-nav{
+position:sticky;
+top:0;
+background:white;
+padding:10px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+border-bottom:2px solid #ddd;
+}
+details{
+max-width:300px;
+margin:20px auto;
+}
+
+summary{
+background:#d4a017;
+color:white;
+padding:12px;
+font-size:20px;
+font-weight:bold;
+text-align:center;
+border-radius:10px;
+cursor:pointer;
+}
+
+details a{
+display:block;
+padding:10px;
+text-decoration:none;
+color:#333;
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+details a:hover{
+background:#f5f5f5;
+}
+
+.menu-nav a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+background:#d4a017;
+padding:10px 15px;
+border-radius:10px;
+}
+}
+</style>
+
+</head>
+
+<body>
+<div class="menu-nav">
+
+  <details>
+
+    <summary>☰ MENÚ</summary>
+
+<a href="#tequila">Tequila</a>
+<a href="#whisky">Whisky</a>
+<a href="#ron">Ron</a>
+<a href="#vodka">Vodka</a>
+<a href="#mezcal">Mezcal</a>
+<a href="#ginebra">Ginebra</a>
+<a href="#cervezas">Cervezas</a>
+<a href="#bebidas">Bebidas</a>
+<a href="#preparados">Preparados</a>
+<a href="#paquete-parrillada-mixta">Paquete Parrillada Mixta</a>
+<a href="#especialidades-del-horno">Especialidades del Horno</a>
+<a href="#especialidades-de-la-casa">Especialidades de la Casa</a>
+<a href="#entradas">Entradas</a>
+<a href="#cortes">Cortes</a>
+<a href="#mariscos">Mariscos</a>
+<a href="#molcajetes">Molcajetes</a>
+<a href="#postres">Postres</a>
+<a href="#paquetes-con-botella">Paquetes con Botella</a>
+<a href="#viernes,-sabado-y-domingo">Viernes, Sábados y Domingos</a>
+
+</details>
+
+</div>
+<h1>MENÚ</h1><h2 id="especialidades-del-horno">Especialidades del Horno</h2>
+
+<div class="item">
+<span>Parrillada Especial con arrachera (1,300 g)</span>
+<span class="price">$949</span>
+</div>
+
+<div class="item">
+<span>Parrillada Mixta (1,380 g)</span>
+<span class="price">$849</span>
+</div>
+
+<div class="item">
+<span>Lechón (350 g)</span>
+<span class="price">$319</span>
+</div>
+
+<div class="item">
+<span>Chorizo (240 g)</span>
+<span class="price">$289</span>
+</div>
+
+<div class="item">
+<span>Chamorro (700 g)</span>
+<span class="price">$299</span>
+</div>
+
+<div class="item">
+<span>Pollo al Pastor (300 g)</span>
+<span class="price">$289</span>
+</div><h2 id="especialidades-de-la-casa">Especialidades de la Casa</h2>
+
+<div class="item">
+<span>Cordero (1,450 g)</span>
+<span class="price">$1,199</span>
+</div>
+
+<div class="item">
+<span>Cordero al Pastor (350 g)</span>
+<span class="price">$529</span>
+</div><h2 id="viernes,-sabado-y-domingo">Viernes, Sábados y Domingos</h2>
+
+<div class="item">
+<span>Parrillada de Carnitas (1,450 g)</span>
+<span class="price">$839</span>
+</div>
+
+<div class="item">
+<span>Orden de Carnitas (350 g)</span>
+<span class="price">$379</span>
+</div><h2 id="entradas">Entradas</h2>
+
+<div class="item"><span>Molcajete de Guacamole con Chicharrón</span><span class="price">$289</span></div>
+<div class="item"><span>Tacos carboneros (4 pz)</span><span class="price">$99</span></div>
+<div class="item"><span>Tacos canelos (4 pz)</span><span class="price">$199</span></div>
+<div class="item"><span>Chistorra (245 g)</span><span class="price">$199</span></div>
+<div class="item"><span>Cecina (55 g)</span><span class="price">$199</span></div>
+<div class="item"><span>Codorniz (3 pz)</span><span class="price">$229</span></div>
+<div class="item"><span>Consomé</span><span class="price">$99</span></div>
+<div class="item"><span>Panela (340 g)</span><span class="price">$149</span></div>
+<div class="item"><span>Queso Fresco (210 g)</span><span class="price">$129</span></div>
+<div class="item"><span>Queso Fundido (220 g)</span><span class="price">$239</span></div>
+<div class="item"><span>Quesadillas (4 pz)</span><span class="price">$139</span></div>
+<div class="item"><span>Ensalada (350 g)</span><span class="price">$149</span></div>
+<div class="item"><span>Frijoles (220 g)</span><span class="price">$89</span></div>
+<div class="item"><span>Guacamole (280 g)</span><span class="price">$149</span></div>
+<div class="item"><span>Arroz</span><span class="price">$49</span></div><h2 id="cortes">Cortes</h2>
+
+<div class="item"><span>T-Bone (400 g)</span><span class="price">$399</span></div>
+<div class="item"><span>Rib-Eye (400 g)</span><span class="price">$429</span></div>
+<div class="item"><span>Cow Boy (400 g)</span><span class="price">$499</span></div>
+<div class="item"><span>Vacío (400 g)</span><span class="price">$629</span></div>
+<div class="item"><span>Arrachera (280 g)</span><span class="price">$329</span></div>
+<div class="item"><span>Tomahawk Prime (900 g)</span><span class="price">$1,049</span></div>
+<div class="item"><span>Tomahawk Angus (1,600 g)</span><span class="price">$1,849</span></div>
+
+<div class="note">
+Guarnición: Puré de papas y verduras salteada
+</div>
+<h2 id="mariscos">Mariscos</h2>
+
+<div class="item"><span>Langosta Puerto Nuevo de Temporada</span><span class="price">$1,099</span></div>
+
+<div class="item"><span>Camarones al Gusto (180 g)</span><span class="price">$329</span></div>
+
+<div class="item"><span>Filete al Gusto (230 g)</span><span class="price">$249</span></div>
+
+<div class="item"><span>Cóctel de Camarón (180 g)</span><span class="price">$259</span></div>
+
+<div class="item"><span>Ceviche de Pescado (220 g)</span><span class="price">$179</span></div>
+
+<div class="item"><span>Ceviche de Camarón (180 g)</span><span class="price">$249</span></div>
+
+<div class="item"><span>Mariscada (1,170 g)</span><span class="price">$1,499</span></div>
+
+<div class="note">
+3 órdenes de camarón al gusto, filete y ceviche de pescado
+</div>
+
+<div class="item"><span>Cola de Langosta Importada (122 g)</span><span class="price">$2,299</span></div><h2 id="molcajetes">Molcajetes</h2>
+
+<div class="item"><span>Arrachera (280 g)</span><span class="price">$349</span></div>
+
+<div class="item"><span>Mixto (Arrachera y Camarón 280 g)</span><span class="price">$399</span></div>
+
+<div class="item"><span>Camarón (180 g)</span><span class="price">$389</span></div><h2 id="postres">Postres</h2>
+
+<div class="item"><span>Pay de la Casa (1 rebanada)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Pastel de Chocolate (1 rebanada)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Pastel de 3 Leches (1 rebanada)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Nieve Bellagio (1 pz)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Chongos Zamoranos (250 g)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Brownies con Nieve (1 bola)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Flan (1 pz)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Jericalla (1 pz)</span><span class="price">$49</span></div><h2 id="bebidas">Bebidas</h2>
+
+<div class="item"><span>Jarra (Limonada, Naranjada o Arándanos) 1.5 L</span><span class="price">$199</span></div>
+
+<div class="item"><span>Jugo de Piña (300 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Jugo de Naranja (300 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Jugo de Arándano (300 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Jugo de Uva (300 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Clamato (355 ml)</span><span class="price">$99</span></div>
+
+<div class="item"><span>Limonada o Naranjada (355 ml)</span><span class="price">$69</span></div>
+
+<div class="item"><span>Agua Quina (296 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Ginger Ale (355 ml)</span><span class="price">$69</span></div>
+
+<div class="item"><span>Red Bull (250 ml)</span><span class="price">$119</span></div>
+
+<div class="item"><span>Refresco (355 ml)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Café de Olla (233 ml)</span><span class="price">$69</span></div>
+
+<div class="item"><span>Café Capuchino (233 ml)</span><span class="price">$89</span></div>
+
+<div class="item"><span>Café Expreso (60 ml)</span><span class="price">$89</span></div>
+
+<div class="item"><span>Café Expreso Doble (120 ml)</span><span class="price">$109</span></div>
+
+<div class="item"><span>Agua Natural (600 ml)</span><span class="price">$39</span></div>
+
+<div class="item"><span>Conga (355 ml)</span><span class="price">$109</span></div><h2 id="preparados">Preparados</h2>
+
+<div class="item"><span>Cazuela con Tequila (535 ml)</span><span class="price">$199</span></div>
+
+<div class="item"><span>Cazuela sin Vino (335 ml)</span><span class="price">$139</span></div>
+
+<div class="item"><span>Sangría (335 ml)</span><span class="price">$139</span></div>
+
+<div class="item"><span>Margarita (335 ml)</span><span class="price">$139</span></div>
+
+<div class="item"><span>Medias de Seda (355 ml)</span><span class="price">$139</span></div>
+
+<div class="item"><span>Micheladas (355 ml)</span><span class="price">$109</span></div>
+
+<div class="item"><span>Piña Colada (355 ml)</span><span class="price">$149</span></div>
+
+<div class="item"><span>Rusa de Cerveza (355 ml)</span><span class="price">$149</span></div>
+
+<div class="item"><span>Clericot (355 ml)</span><span class="price">$159</span></div>
+
+<div class="item"><span>Sangrita (88 ml)</span><span class="price">$69</span></div>
+
+<div class="item"><span>Vampiro (300 ml)</span><span class="price">$139</span></div>
+
+<div class="item"><span>Vodka Tonic (300 ml)</span><span class="price">$139</span></div>
+
+<div class="item"><span>Piñada (355 ml)</span><span class="price">$119</span></div>
+
+<div class="item"><span>Carajillo (355 ml)</span><span class="price">$189</span></div>
+
+<div class="item"><span>Mezcalita (300 ml)</span><span class="price">$199</span></div>
+
+<div class="item"><span>Aperol Spritz (300 ml)</span><span class="price">$159</span></div>
+
+<div class="item"><span>Clamato con cerveza (400 ml)</span><span class="price">$109</span></div><h2 id="cervezas">Cervezas</h2>
+
+<div class="item"><span>XX Lager (325 ml)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Tecate Light (325 ml)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Bohemia Clara (355 ml)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Bohemia Oscura (355 ml)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Bohemia Cristal (355 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Heineken (355 ml)</span><span class="price">$59</span></div>
+
+<div class="item"><span>Amstel Ultra (355 ml)</span><span class="price">$69</span></div>
+
+<div class="item"><span>Tecate Original (325 ml)</span><span class="price">$49</span></div>
+
+<div class="item"><span>Heineken 0.0 (355 ml)</span><span class="price">$49</span></div><h2>Digestivos</h2>
+
+<div class="item"><span>Baileys (Copa)</span><span class="price">$169</span></div>
+
+<div class="item"><span>Kahlúa (Copa)</span><span class="price">$159</span></div>
+
+<div class="item"><span>Anís Seco (Copa)</span><span class="price">$159</span></div>
+
+<div class="item"><span>Anís Dulce (Copa)</span><span class="price">$159</span></div>
+
+<div class="item"><span>Amaretto Disaronno (Copa)</span><span class="price">$159</span></div>
+
+<div class="item"><span>Frangelico (Copa)</span><span class="price">$169</span></div>
+
+<div class="item"><span>Licor 43 (Copa)</span><span class="price">$169</span></div>
+
+<div class="item"><span>Sambuca Blanco (Copa)</span><span class="price">$179</span></div>
+
+<div class="item"><span>Sambuca Negro (Copa)</span><span class="price">$179</span></div><h2 id="paquete-parrillada-mixta">Paquete Parrillada Mixta</h2>
+
+<div class="note">
+Incluye: Lechón 350 g, Pollo 350 g, Chorizo 350 g, Orden de frijoles 350 g,
+Guacamole 250 g y 5 refrescos de la familia Coca-Cola de 355 ml.
+<br><br>
+Para 5 personas
+<br>
+Opcional fin de semana (Carnitas de viernes a domingo)
+</div><h2 id="paquetes-con-botella">Paquetes con Botella</h2>
+
+<div class="item"><span>Cuervo Tradicional Reposado / Plata (695 ml)</span><span class="price">$2,399</span></div>
+
+<div class="item"><span>Tequila 1800 Cristalino (700 ml)</span><span class="price">$3,319</span></div>
+
+<div class="item"><span>Tequila Dobel Diamante (700 ml)</span><span class="price">$3,319</span></div>
+
+<div class="item"><span>Tequila Dobel Blanco (700 ml)</span><span class="price">$2,829</span></div>
+
+<div class="item"><span>Reserva de la Familia Platino (750 ml)</span><span class="price">$3,799</span></div>
+
+<div class="item"><span>Bushmills 10 Años (750 ml)</span><span class="price">$3,529</span></div>
+
+<div class="item"><span>7 Leguas Blanco (700 ml)</span><span class="price">$2,549</span></div>
+
+<div class="item"><span>Tequila Altos Blanco (750 ml)</span><span class="price">$2,159</span></div>
+
+<div class="item"><span>Martell Blue Swift (750 ml)</span><span class="price">$4,099</span></div>
+
+<div class="item"><span>Martell V.S.O.P. (700 ml)</span><span class="price">$3,699</span></div>
+
+<div class="item"><span>Chivas 12 (750 ml)</span><span class="price">$3,699</span></div>
+
+<div class="item"><span>Campo Azul Plata (750 ml)</span><span class="price">$2,259</span></div>
+
+<div class="item"><span>Tequila Centenario Plata (700 ml)</span><span class="price">$2,349</span></div>
+
+<div class="item"><span>Tequila Centenario Reposado (700 ml)</span><span class="price">$2,399</span></div>
+
+<div class="item"><span>Tequila Centenario Añejo (695 ml)</span><span class="price">$2,799</span></div>
+
+<div class="item"><span>San Matías Cristalino (750 ml)</span><span class="price">$3,209</span></div>
+
+<div class="item"><span>San Matías Gran Reserva Blanco (700 ml)</span><span class="price">$2,799</span></div>
+
+<div class="item"><span>San Matías Extra Añejo (700 ml)</span><span class="price">$3,099</span></div>
+<h2 id="tequila">Tequilas</h2>
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>30-30 Blanco</span>
+<span>$1,049</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>30-30 Reposado</span>
+<span>$1,149</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>30-30 Cristalino</span>
+<span>$2,349</span>
+<span>$299</span>
+</div>
+
+<div class="drink">
+<span>Altos Reposado</span>
+<span>$1,399</span>
+<span>$169</span>
+</div>
+
+<div class="drink">
+<span>Altos Plata</span>
+<span>$1,199</span>
+<span>$159</span>
+</div>
+
+<div class="drink">
+<span>Antiguo Blanco</span>
+<span>$1,099</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Antiguo Reposado</span>
+<span>$1,299</span>
+<span>$169</span>
+</div>
+
+<div class="drink">
+<span>San Matías Cristal</span>
+<span>$2,299</span>
+<span>$239</span>
+</div>
+
+<div class="drink">
+<span>San Matías G.R. Ex. Añejo</span>
+<span>$1,949</span>
+<span>$239</span>
+</div>
+
+<div class="drink">
+<span>San Matías G.R. Blanco</span>
+<span>$1,399</span>
+<span>$179</span>
+</div><div class="drink">
+<span>Pueblo Viejo Añejo</span>
+<span>$1,749</span>
+<span>$199</span>
+</div>
+
+<div class="drink">
+<span>Pueblo Viejo Reposado</span>
+<span>$1,299</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>1800 Blanco</span>
+<span>$1,199</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>1800 Reposado</span>
+<span>$1,299</span>
+<span>$169</span>
+</div>
+
+<div class="drink">
+<span>1800 Añejo</span>
+<span>$1,849</span>
+<span>$229</span>
+</div>
+
+<div class="drink">
+<span>1800 Añejo Cristalino</span>
+<span>$2,249</span>
+<span>$279</span>
+</div>
+
+<div class="drink">
+<span>3 Generaciones Plata</span>
+<span>$1,399</span>
+<span>$179</span>
+</div>
+
+<div class="drink">
+<span>3 Generaciones Reposado</span>
+<span>$1,499</span>
+<span>$199</span>
+</div>
+
+<div class="drink">
+<span>3 Generaciones Añejo</span>
+<span>$1,849</span>
+<span>$239</span>
+</div>
+
+<div class="drink">
+<span>3 Generaciones Cristalino</span>
+<span>$2,399</span>
+<span>$289</span>
+</div><div class="drink">
+<span>7 Leguas Blanco</span>
+<span>$1,399</span>
+<span>$199</span>
+</div>
+
+<div class="drink">
+<span>7 Leguas Reposado</span>
+<span>$1,499</span>
+<span>$209</span>
+</div>
+
+<div class="drink">
+<span>Campo Azul Selecto Blanco</span>
+<span>$1,099</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Campo Azul Selecto Reposado</span>
+<span>$1,249</span>
+<span>$159</span>
+</div>
+
+<div class="drink">
+<span>Campo Azul Cristalino</span>
+<span>$2,199</span>
+<span>$279</span>
+</div>
+
+<div class="drink">
+<span>Campo Azul 1940</span>
+<span>$2,199</span>
+<span>$279</span>
+</div>
+
+<div class="drink">
+<span>Centinela Reposado</span>
+<span>$1,449</span>
+<span>$189</span>
+</div>
+
+<div class="drink">
+<span>Centinela Añejo</span>
+<span>$1,799</span>
+<span>$229</span>
+</div>
+
+<div class="drink">
+<span>Centenario Plata</span>
+<span>$999</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Centenario Reposado</span>
+<span>$1,199</span>
+<span>$159</span>
+</div>
+
+<div class="drink">
+<span>Centenario Añejo</span>
+<span>$2,049</span>
+<span>$259</span>
+</div><div class="drink">
+<span>Cuervo Tradicional Reposado</span>
+<span>$1,149</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Cuervo Tradicional Cristalino</span>
+<span>$1,799</span>
+<span>$229</span>
+</div>
+
+<div class="drink">
+<span>Cuervo Tradicional Plata</span>
+<span>$1,099</span>
+<span>$139</span>
+</div>
+
+<div class="drink">
+<span>Don Julio 70</span>
+<span>$2,949</span>
+<span>$369</span>
+</div>
+
+<div class="drink">
+<span>Don Julio Blanco</span>
+<span>$1,749</span>
+<span>$209</span>
+</div>
+
+<div class="drink">
+<span>Don Julio Reposado</span>
+<span>$1,699</span>
+<span>$219</span>
+</div>
+
+<div class="drink">
+<span>Don Julio Añejo</span>
+<span>$2,949</span>
+<span>$369</span>
+</div>
+
+<div class="drink">
+<span>Don Julio 1942 Extra Añejo</span>
+<span>$7,749</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>Cascahuin Blanco</span>
+<span>$1,049</span>
+<span>$109</span>
+</div><div class="drink">
+<span>Herradura Plata</span>
+<span>$1,499</span>
+<span>$189</span>
+</div>
+
+<div class="drink">
+<span>Herradura Blanco</span>
+<span>$1,599</span>
+<span>$209</span>
+</div>
+
+<div class="drink">
+<span>Herradura Reposado</span>
+<span>$1,799</span>
+<span>$229</span>
+</div>
+
+<div class="drink">
+<span>Herradura Añejo</span>
+<span>$2,249</span>
+<span>$279</span>
+</div>
+
+<div class="drink">
+<span>Herradura Ultra Añejo</span>
+<span>$2,499</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>Herradura Selección Suprema</span>
+<span>$7,549</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>Hornitos Plata</span>
+<span>$1,099</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Hornitos Reposado</span>
+<span>$1,199</span>
+<span>$159</span>
+</div>
+
+<div class="drink">
+<span>Hornitos Black Barrel</span>
+<span>$1,599</span>
+<span>$209</span>
+</div>
+
+<div class="drink">
+<span>Hornitos Cristalino</span>
+<span>$1,849</span>
+<span>$229</span>
+</div><div class="drink">
+<span>José Cuervo Reserva Familia</span>
+<span>$7,149</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>José Cuervo R. Familia Platino</span>
+<span>$2,499</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>Maestro Tequilero Blanco</span>
+<span>$1,599</span>
+<span>$209</span>
+</div>
+
+<div class="drink">
+<span>Maestro Tequilero Reposado</span>
+<span>$1,849</span>
+<span>$239</span>
+</div>
+
+<div class="drink">
+<span>Maestro Tequilero Añejo</span>
+<span>$2,149</span>
+<span>$279</span>
+</div>
+
+<div class="drink">
+<span>Maestro Tequilero Dobel Diamante</span>
+<span>$2,349</span>
+<span>$299</span>
+</div>
+
+<div class="drink">
+<span>Tapatío Blanco</span>
+<span>$1,299</span>
+<span>$169</span>
+</div>
+
+<div class="drink">
+<span>Tapatío Reposado</span>
+<span>$1,349</span>
+<span>$179</span>
+</div>
+
+<div class="drink">
+<span>Tapatío Añejo</span>
+<span>$1,699</span>
+<span>$219</span>
+</div><div class="drink">
+<span>Tierra Noble Blanco</span>
+<span>$1,649</span>
+<span>$219</span>
+</div>
+
+<div class="drink">
+<span>Tierra Noble Reposado</span>
+<span>$1,749</span>
+<span>$239</span>
+</div>
+
+<div class="drink">
+<span>Tequila Ocho Blanco</span>
+<span>$1,649</span>
+<span>$219</span>
+</div>
+
+<div class="drink">
+<span>Tequila Ocho Reposado</span>
+<span>$1,749</span>
+<span>$229</span>
+</div>
+
+<div class="drink">
+<span>Tequileño Blanco</span>
+<span>$1,099</span>
+<span>$159</span>
+</div>
+
+<div class="drink">
+<span>Tequileño Reposado</span>
+<span>$1,499</span>
+<span>$179</span>
+</div>
+
+<div class="drink">
+<span>Tequileño Cristalino</span>
+<span>$1,699</span>
+<span>$199</span>
+</div>
+
+<div class="drink">
+<span>Tequileño Platinum</span>
+<span>$1,299</span>
+<span>$169</span>
+</div>
+
+<div class="drink">
+<span>Secta Siete Blanco</span>
+<span>$999</span>
+<span>$149</span>
+</div>
+<h2 id="whisky">Whisky</h2>
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Chivas Regal 12</span>
+<span>$2,499</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>Chivas Regal Extra</span>
+<span>$2,579</span>
+<span>$329</span>
+</div>
+
+<div class="drink">
+<span>Chivas XV</span>
+<span>$2,669</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>Chivas Regal 18</span>
+<span>$3,699</span>
+<span>$469</span>
+</div>
+
+<div class="drink">
+<span>Maker's Mark</span>
+<span>$1,649</span>
+<span>$219</span>
+</div>
+
+<div class="drink">
+<span>Royal Salute</span>
+<span>$9,849</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>Buchanan's 12</span>
+<span>$2,199</span>
+<span>$289</span>
+</div>
+
+<div class="drink">
+<span>Buchanan's Master</span>
+<span>$2,599</span>
+<span>$339</span>
+</div>
+
+<div class="drink">
+<span>Buchanan's 18</span>
+<span>$3,849</span>
+<span>$489</span>
+</div>
+
+<div class="drink">
+<span>Buchanan's Red Seal</span>
+<span>$9,949</span>
+<span>N/A</span>
+</div><div class="drink">
+<span>Glenfiddich 12</span>
+<span>$2,499</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>Glenfiddich 15</span>
+<span>$2,999</span>
+<span>$389</span>
+</div>
+
+<div class="drink">
+<span>J. Walker Et. Roja</span>
+<span>$1,399</span>
+<span>$189</span>
+</div>
+
+<div class="drink">
+<span>J. Walker Et. Negra</span>
+<span>$2,499</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>J. Walker Et. 2 Black</span>
+<span>$3,749</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>J. Walker Et. Green</span>
+<span>$3,749</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>J. Walker Et. Azul</span>
+<span>$10,699</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>Jack Daniel's</span>
+<span>$1,399</span>
+<span>$189</span>
+</div>
+
+<div class="drink">
+<span>Grand Old Parr</span>
+<span>$2,499</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>The Macallan 12</span>
+<span>$3,349</span>
+<span>$429</span>
+</div>
+
+<div class="drink">
+<span>The Macallan 15</span>
+<span>$4,849</span>
+<span>N/A</span>
+</div>
+<h2 id="ron">Ron</h2>
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Havana Club 3 años</span>
+<span>$849</span>
+<span>$109</span>
+</div>
+
+<div class="drink">
+<span>Havana Club 7 Años</span>
+<span>$1,199</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Appleton State</span>
+<span>$1,049</span>
+<span>$139</span>
+</div>
+
+<div class="drink">
+<span>Bacardí Añejo</span>
+<span>$1,049</span>
+<span>$139</span>
+</div>
+
+<div class="drink">
+<span>Bacardí Blanco</span>
+<span>$899</span>
+<span>$139</span>
+</div>
+
+<div class="drink">
+<span>Bacardí Solera</span>
+<span>$949</span>
+<span>$129</span>
+</div>
+
+<div class="drink">
+<span>Matusalem Platino</span>
+<span>$899</span>
+<span>$119</span>
+</div>
+
+<div class="drink">
+<span>Zacapa 23 años</span>
+<span>$2,349</span>
+<span>$299</span>
+</div><h2>Cognac</h2>
+
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Martell V.S.O.P.</span>
+<span>$2,349</span>
+<span>$299</span>
+</div>
+
+<div class="drink">
+<span>Martell Cordon Bleu</span>
+<span>$8,949</span>
+<span>$1,129</span>
+</div>
+
+<div class="drink">
+<span>Martell X.O.</span>
+<span>$9,949</span>
+<span>$1,259</span>
+</div>
+
+<div class="drink">
+<span>Rémy Martin V.S.O.P.</span>
+<span>$2,349</span>
+<span>$299</span>
+</div>
+
+<div class="drink">
+<span>Rémy Martin X.O.</span>
+<span>$8,949</span>
+<span>$1,129</span>
+</div>
+
+<div class="drink">
+<span>Courvoisier V.S.O.P</span>
+<span>$2,349</span>
+<span>$299</span>
+</div>
+
+<div class="drink">
+<span>Hennessy V.S.O.P</span>
+<span>$2,449</span>
+<span>$319</span>
+</div>
+
+<div class="drink">
+<span>Hennessy X.O.</span>
+<span>$8,949</span>
+<span>$1,129</span>
+</div>
+<h2 id="mezcal">Mezcal</h2>
+<div class="header-row">
+  <span>Destilado</span>
+  <span>Botella</span>
+  <span>Copa</span>
+</div><div class="drink">
+  <span>Alipus</span>
+  <span>$1,949</span>
+  <span>$259</span>
+</div>
+
+<div class="drink">
+  <span>400 Conejos</span>
+  <span>$1,399</span>
+  <span>$179</span>
+</div>
+
+<div class="drink">
+  <span>Agua Maldita</span>
+  <span>$1,949</span>
+  <span>$259</span>
+</div>
+
+<div class="drink">
+  <span>Zignum Añejo Cristalino</span>
+  <span>$2,949</span>
+  <span>$319</span>
+</div>
+<h2 id="vodka">Vodka</h2>
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Absolut Azul</span>
+<span>$1,099</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Absolut Mandrin</span>
+<span>$1,299</span>
+<span>$179</span>
+</div>
+
+<div class="drink">
+<span>Smirnoff</span>
+<span>$849</span>
+<span>$119</span>
+</div>
+
+<div class="drink">
+<span>Stolichnaya</span>
+<span>$1,099</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Belvedere</span>
+<span>$1,949</span>
+<span>$249</span>
+</div>
+
+<div class="drink">
+<span>Grey Goose</span>
+<span>$1,949</span>
+<span>$249</span>
+</div><h2>Brandy</h2>
+
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Torres 10</span>
+<span>$1,149</span>
+<span>$149</span>
+</div>
+
+<div class="drink">
+<span>Torres 15</span>
+<span>$1,549</span>
+<span>$199</span>
+</div>
+
+<div class="drink">
+<span>Torres 20</span>
+<span>$2,299</span>
+<span>$299</span>
+</div>
+
+<div class="drink">
+<span>Fundador Terry</span>
+<span>$849</span>
+<span>$119</span>
+</div><h2>Champañas & Espumosos</h2>
+
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Moët & Chandon</span>
+<span>$2,549</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>La Gioiosa Fragolino</span>
+<span>$799</span>
+<span>N/A</span>
+</div>
+
+<div class="drink">
+<span>Riunite Lambrusco</span>
+<span>$699</span>
+<span>N/A</span>
+</div>
+<h2 id="ginebra">Ginebra</h2>
+<div class="header-row">
+<span>Destilado</span>
+<span>Botella</span>
+<span>Copa</span>
+</div><div class="drink">
+<span>Beefeater</span>
+<span>$1,149</span>
+<span>$189</span>
+</div>
+
+<div class="drink">
+<span>Tanqueray</span>
+<span>$1,149</span>
+<span>$189</span>
+</div>
